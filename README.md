@@ -1,4 +1,4 @@
-# Army Unit HR Management App
+# Army Unit HR Management App with updates by DevOz
 
 A simplified HR App for managing Military Unit Staff build with Angular.
 
